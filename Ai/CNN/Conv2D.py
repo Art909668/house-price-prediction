@@ -1,6 +1,5 @@
-from CNN.settings import settings
-from CNN.my_functions import relu
-from CNN.image import *
+from Ai.CNN.my_functions import relu
+from Ai.CNN.image import *
 
 class Conv2D:
 
@@ -92,8 +91,8 @@ class Conv2D:
         delta = np.zeros_like(self.pooling_mask, dtype=float)
 
         for d in range(self.kernels_number):
-            for h in range(self.input_matrix.shape[1]):
-                for w in range(self.input_matrix.shape[2]):
+            for h in range(d_out.shape[1]):
+                for w in range(d_out.shape[2]):
                     start_h = h * self.stride
                     end_h = start_h + self.pool_size
                     start_w = w * self.stride
@@ -102,6 +101,11 @@ class Conv2D:
                     delta[d, start_h:end_h, start_w:end_w] = window * d_out[d, h, w]
         return delta
 
+    def backward(self, d_out):
+        pass
+
+    def flatten(self, output):
+        return output.reshape(-1)
 
 
 

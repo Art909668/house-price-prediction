@@ -1,7 +1,6 @@
-from CNN.settings import settings
-from CNN.Conv2D import Conv2D
-from CNN.my_functions import relu
-from CNN.image import *
+from Ai.CNN.settings import settings
+from Ai.CNN.Conv2D import Conv2D
+from Ai.CNN.image import *
 
 
 matrix = get_image(settings.image_path)
