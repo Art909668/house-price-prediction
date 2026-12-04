@@ -6,11 +6,11 @@ def loss_function(output, target):
 def loss_function_derivative(output, target):
     return -2 * (target - output)
 
-# def sigmoid(x):
-#     return 1 / (1 + np.exp(-x))
-#
-# def sigmoid_derivative(y):
-#     return y * (1 - y)
+def sigmoid(x):
+    return 1 / (1 + np.exp(-x))
+
+def sigmoid_derivative(y):
+    return y * (1 - y)
 
 def relu(x):
     return np.maximum(0.01 * x, x)

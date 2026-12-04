@@ -4,42 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0f03bf5b-e378-4d20-83ab-6510117d62cf" name="Changes" comment="fghjkjh">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ai/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dftg.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fghg.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fghj.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fghjhg.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fghjk.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ghkjmhngh.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/perceptron/AI.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/perceptron/Items.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/perceptron/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/perceptron/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/perceptron/my_functions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/perceptron/work.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rtgyuhji.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/snake.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tfgyuh.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tfygjyt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tghgrg.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/torchmain.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/yrdtfgvhbn.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNN/Conv2D.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/Conv2D.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNN/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNN/ai.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/ai.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNN/image.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/image.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNN/my_functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/my_functions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNN/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/settings.py" afterDir="false" />
+    <list default="true" id="0f03bf5b-e378-4d20-83ab-6510117d62cf" name="Changes" comment="clean data">
+      <change afterPath="$PROJECT_DIR$/Ai/CNN/work.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gbghldflgh.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gbgntj/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gbgntj/hehfghj.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gbgntj/learn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gbgntj/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gbgntj/xxdcfvg.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/Conv2D.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/CNN/Conv2D.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/ai.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/AI.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/perceptron/AI.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/my_functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/Ai/perceptron/my_functions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/work.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dftg.py" beforeDir="false" afterPath="$PROJECT_DIR$/dftg.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,8 +28,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Jupyter Notebook" />
         <option value="Dockerfile" />
+        <option value="Jupyter Notebook" />
         <option value="Python Script" />
       </list>
     </option>
@@ -58,6 +37,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Art909668"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Art909668/-house-price-prediction.git",
+    "accountId": "57813d5e-83c2-4f00-8af8-bdfe2ac74f78"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -70,14 +61,17 @@
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;Python.AI.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Conv2D.executor&quot;: &quot;Run&quot;,
     &quot;Python.ai.executor&quot;: &quot;Run&quot;,
     &quot;Python.dftg.executor&quot;: &quot;Run&quot;,
     &quot;Python.fghg.executor&quot;: &quot;Run&quot;,
     &quot;Python.fghj.executor&quot;: &quot;Run&quot;,
     &quot;Python.fghjk.executor&quot;: &quot;Run&quot;,
     &quot;Python.ghkjmhngh.executor&quot;: &quot;Run&quot;,
+    &quot;Python.hehfghj.executor&quot;: &quot;Run&quot;,
     &quot;Python.image.executor&quot;: &quot;Run&quot;,
     &quot;Python.inv.det.executor&quot;: &quot;Run&quot;,
+    &quot;Python.learn.executor&quot;: &quot;Run&quot;,
     &quot;Python.lo.executor&quot;: &quot;Run&quot;,
     &quot;Python.local_ai.executor&quot;: &quot;Debug&quot;,
     &quot;Python.main.executor&quot;: &quot;Run&quot;,
@@ -88,11 +82,12 @@
     &quot;Python.tghgrg.executor&quot;: &quot;Run&quot;,
     &quot;Python.torchmain.executor&quot;: &quot;Run&quot;,
     &quot;Python.work.executor&quot;: &quot;Run&quot;,
+    &quot;Python.xxdcfvg.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -133,13 +128,40 @@
       <option name="project" value="LOCAL" />
       <updated>1793968318358</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="fghjkjhkumjnyhbtg">
+      <option name="closed" value="true" />
+      <created>1793972820531</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1793972820531</updated>
+    </task>
+    <task id="LOCAL-00004" summary="kjnhbg">
+      <option name="closed" value="true" />
+      <created>1793973096914</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1793973096914</updated>
+    </task>
+    <task id="LOCAL-00005" summary="clean data">
+      <option name="closed" value="true" />
+      <created>1796395937096</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796395937096</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="," />
     <MESSAGE value="fghjkjh" />
-    <option name="LAST_COMMIT_MESSAGE" value="fghjkjh" />
+    <MESSAGE value="fghjkjhkumjnyhbtg" />
+    <MESSAGE value="kjnhbg" />
+    <MESSAGE value="clean data" />
+    <option name="LAST_COMMIT_MESSAGE" value="clean data" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
