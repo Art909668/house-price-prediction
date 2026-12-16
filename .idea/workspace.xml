@@ -4,24 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0f03bf5b-e378-4d20-83ab-6510117d62cf" name="Changes" comment="clean data">
-      <change beforePath="$PROJECT_DIR$/Ai/CNN/Conv2D.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/CNN/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/CNN/image.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/CNN/my_functions.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/CNN/settings.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/CNN/work.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/perceptron/AI.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/perceptron/Items.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/perceptron/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/perceptron/app.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ai/perceptron/my_functions.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/hehfghj.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/learn.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/xxdcfvg.py" beforeDir="false" />
-    </list>
+    <list default="true" id="0f03bf5b-e378-4d20-83ab-6510117d62cf" name="Changes" comment="last" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -45,12 +28,12 @@
     &quot;assignee&quot;: &quot;Art909668&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Art909668/-house-price-prediction.git&quot;,
-    &quot;accountId&quot;: &quot;57813d5e-83c2-4f00-8af8-bdfe2ac74f78&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Art909668/house-price-prediction.git",
+    "accountId": "57813d5e-83c2-4f00-8af8-bdfe2ac74f78"
   }
-}</component>
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -174,7 +157,23 @@
       <option name="project" value="LOCAL" />
       <updated>1797429003121</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="clean data">
+      <option name="closed" value="true" />
+      <created>1797429299939</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1797429299939</updated>
+    </task>
+    <task id="LOCAL-00009" summary="last">
+      <option name="closed" value="true" />
+      <created>1797429350497</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1797429350497</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -183,7 +182,8 @@
     <MESSAGE value="fghjkjhkumjnyhbtg" />
     <MESSAGE value="kjnhbg" />
     <MESSAGE value="clean data" />
-    <option name="LAST_COMMIT_MESSAGE" value="clean data" />
+    <MESSAGE value="last" />
+    <option name="LAST_COMMIT_MESSAGE" value="last" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
