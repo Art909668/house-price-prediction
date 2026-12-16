@@ -5,19 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0f03bf5b-e378-4d20-83ab-6510117d62cf" name="Changes" comment="clean data">
-      <change afterPath="$PROJECT_DIR$/fjbdfjf.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gchjdhn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hjuhg.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/house_prediction/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/house_prediction/functions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/house_prediction/lists.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/house_prediction/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/house_prediction/pipelines.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/hehfghj.py" beforeDir="false" afterPath="$PROJECT_DIR$/gbgntj/hehfghj.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/learn.py" beforeDir="false" afterPath="$PROJECT_DIR$/gbgntj/learn.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/main.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/gbgntj/xxdcfvg.py" beforeDir="false" afterPath="$PROJECT_DIR$/gbgntj/xxdcfvg.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/Conv2D.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/image.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/my_functions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/settings.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/CNN/work.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/AI.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/Items.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ai/perceptron/my_functions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gbgntj/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gbgntj/hehfghj.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gbgntj/learn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gbgntj/xxdcfvg.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -163,7 +166,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796401411773</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="clean data">
+      <option name="closed" value="true" />
+      <created>1797429003121</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1797429003121</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
