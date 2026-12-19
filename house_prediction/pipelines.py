@@ -1,5 +1,7 @@
 from sklearn.impute import SimpleImputer
-from sklearn.pipeline import Pipeline
+from sklearn.linear_model import LinearRegression
+from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
+from sklearn.pipeline import Pipeline as SklearnPipeline
 from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder, OrdinalEncoder, StandardScaler, RobustScaler, FunctionTransformer
 from house_prediction.functions import *
@@ -7,7 +9,7 @@ from house_prediction.lists import *
 import numpy as np
 
 
-ordinal_pipeline = Pipeline([
+ordinal_pipeline = SklearnPipeline([
     ('imputer', SimpleImputer(
         strategy='constant',
         fill_value='Missing'
@@ -20,14 +22,14 @@ ordinal_pipeline = Pipeline([
     ('after_encoder', StandardScaler())
 ])
 
-missing_pipeline = Pipeline([
+missing_pipeline = SklearnPipeline([
     ('imputer', SimpleImputer(
         strategy='constant',
         fill_value='Missing'
     )),
 ])
 
-mode_pipeline = Pipeline([
+mode_pipeline = SklearnPipeline([
     ('imputer', SimpleImputer(
         strategy='most_frequent'
     )),
@@ -40,7 +42,7 @@ nominal_preprocessor = ColumnTransformer([
     verbose_feature_names_out=False
 )
 
-grouper_preprocessor = Pipeline([
+grouper_preprocessor = SklearnPipeline([
     (
         'LotConfig_grouper',
         RareCategoryGrouper(
@@ -143,7 +145,7 @@ grouper_preprocessor = Pipeline([
 
 ])
 
-nominal_pipeline = Pipeline([
+nominal_pipeline = SklearnPipeline([
     ('nominal', nominal_preprocessor),
     ('grouper', grouper_preprocessor),
     ('encoder', OneHotEncoder(
@@ -158,13 +160,13 @@ log_transformer = FunctionTransformer(
     feature_names_out='one-to-one'
 )
 
-scaler_pipeline = Pipeline([
+scaler_pipeline = SklearnPipeline([
     ('imputer', SimpleImputer(strategy='median')),
     ('loging', log_transformer),
     ('scaler', RobustScaler())
 ])
 
-continuous_pipeline = Pipeline([
+continuous_pipeline = SklearnPipeline([
     ('imputer', SimpleImputer(strategy='constant', fill_value=0)),
     ('encoder', StandardScaler())
 ])
@@ -185,17 +187,27 @@ first_clean_data_preprocessor = ColumnTransformer(
     verbose_feature_names_out=False
 )
 
-create_new_columns_transformer = Pipeline([
+create_new_columns_transformer = SklearnPipeline([
 
     ('binarization_garage', FunctionTransformer(have_garage)),
     ('fill_zeros_garage', first_clean_data_preprocessor),
 
-    ('sum_columns', SumColumns(
+    ('sum_columns_sf', SumColumns(
         name_new_column='TotalSF',
         cols_for_create_new=['TotalBsmtSF', '1stFlrSF', '2ndFlrSF']
-    )
+    )),
 
-    ),
+    ('sum_columns_porch_sf', SumColumns(
+    name_new_column="TotalPorchSF",
+    cols_for_create_new=['OpenPorchSF', 'EnclosedPorch', '3SsnPorch', 'ScreenPorch']
+    )),
+
+    ('sum_columns_bath_sf', SumColumns(
+        name_new_column="TotalBath",
+        cols_for_create_new=['FullBath', 'HalfBath', 'BsmtFullBath', 'BsmtHalfBath'],
+        k=[1, 0.5, 1, 0.5]
+    )),
+
     ('create_new_age_columns', AgeTransformer(
         name_columns_sold_year=[
             'YrSold',
@@ -216,10 +228,6 @@ create_new_columns_transformer = Pipeline([
     ('binarization_renovated', FunctionTransformer(was_renovated))
 ])
 
-drop_cols_transformer = FunctionTransformer(
-    lambda X: X.drop(columns=cols_to_drop)
-)
-
 preprocessor = ColumnTransformer(
     transformers=[
         ('ordinal', ordinal_pipeline, ordinal_cols),
@@ -237,9 +245,30 @@ preprocessor = ColumnTransformer(
 )
 
 
-pipe = Pipeline([
+RandomForest_model = RandomForestRegressor(
+    n_estimators=300,
+    max_depth=10,
+    min_samples_split=3,
+    min_samples_leaf=2,
+    random_state=42,
+    n_jobs=-1
+)
+
+GradientBoosting_model = GradientBoostingRegressor(
+    n_estimators=100,
+    learning_rate=0.05,
+    min_samples_split=3,
+    min_samples_leaf=2,
+    random_state=42,
+    max_depth=5,
+)
+
+
+pipe = SklearnPipeline([
     ("create_new_columns", create_new_columns_transformer),
     ('preprocessor', preprocessor),
-    ("drop_cols", drop_cols_transformer),
+    ("drop_cols", FunctionTransformer(drop_cols)),
+    ("model", GradientBoosting_model),
 ])
+
 pipe.set_output(transform="pandas")

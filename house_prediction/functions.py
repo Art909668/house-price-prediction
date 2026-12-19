@@ -1,4 +1,4 @@
-from house_prediction.lists import comparison_operators, ops
+from house_prediction.lists import comparison_operators, ops, cols_to_drop
 from sklearn.base import BaseEstimator, TransformerMixin, OneToOneFeatureMixin
 import numpy as np
 import pandas as pd
@@ -40,9 +40,10 @@ class FillOtherValues(BaseEstimator, TransformerMixin, OneToOneFeatureMixin):
 
 class SumColumns(BaseEstimator, TransformerMixin):
 
-    def __init__(self, name_new_column, cols_for_create_new=None):
+    def __init__(self, name_new_column, cols_for_create_new=None, k=None):
         self.name_new_column = name_new_column
         self.cols_for_create_new = cols_for_create_new
+        self.k = k
 
     def fit(self, X, y=None):
         self.feature_names_in_ = np.asarray(X.columns, dtype=object)
@@ -52,11 +53,14 @@ class SumColumns(BaseEstimator, TransformerMixin):
     def transform(self, X, y=None):
 
         x = X.copy()
-        if self.cols_for_create_new is not None:
+        if self.k is None:
             x[self.name_new_column] = x[self.cols_for_create_new].sum(axis=1, numeric_only=True)
         else:
-            x[self.name_new_column] = x.sum(axis=1, numeric_only=True)
-
+            x[self.name_new_column] = (
+                x[self.cols_for_create_new]
+                .mul(self.k)
+                .sum(axis=1)
+            )
         return x
 
     def get_feature_names_out(self, input_features=None):
@@ -297,8 +301,8 @@ def encode_cyclical_feature(df, column_name, max_number_of_features=12):
     return df
 
 
-
-
+def drop_cols(df):
+    return df.drop(columns=cols_to_drop, errors="ignore")
 
 
 

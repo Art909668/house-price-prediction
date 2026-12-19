@@ -1,54 +1,39 @@
-from house_prediction.pipelines import pipe
-from house_prediction.functions import *
+from contextlib import asynccontextmanager
+from fastapi import FastAPI, HTTPException
+from house_prediction.models import *
 import pandas as pd
-import os
+import numpy as np
+from pathlib import Path
+import joblib
 
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "house_price_pipeline.pkl"
 
-file_path = r"C:\Users\Администратор\.cache\kagglehub\competitions\house-prices-advanced-regression-techniques"
-train = pd.read_csv(os.path.join(file_path, 'train.csv'))
-test = pd.read_csv(os.path.join(file_path, 'test.csv'))
+ml_models = {}
 
-pd.set_option('display.max_columns', None)
-pd.set_option('display.max_rows', None)
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    ml_models["house_price"] = joblib.load(MODEL_PATH)
+    yield
+    ml_models.clear()
 
-
-train_X = train.drop(columns=['SalePrice', 'Id'])
-train_y = np.log1p(train['SalePrice'])
-
-test_X = test.drop(columns=['Id'])
-
-pipe.fit(train_X, train_y)
-
-
-X_train_transformed = pipe.transform(train_X)
-
-X_test_transformed = pipe.transform(test_X)
-
-X_train_transformed.to_csv(
-    os.path.join(file_path, 'train_transformed.csv'),
-    index=False
-)
-
-
-X_test_transformed.to_csv(
-    os.path.join(file_path, 'test_transformed.csv'),
-    index=False
-)
-
-
-pd.Series(train_y).to_csv(
-    os.path.join(file_path, 'train_y.csv'),
-    index=False
-)
+app = FastAPI(lifespan=lifespan)
 
 
 
+@app.post("/predict", response_model=PredictionResponse)
+def predict_price(features: HouseFeatures):
+    pipeline = ml_models.get("house_price")
+    if pipeline is None:
+        raise HTTPException(status_code=503, detail="Модель не загружена")
 
+    input_df = pd.DataFrame([features.model_dump(by_alias=True)])
+    prediction = pipeline.predict(input_df)
+    return PredictionResponse(predicted_price=float(np.expm1(prediction[0])))
 
-
-
-
-
+@app.get("/")
+def root():
+    return 'work'
 
 
 
